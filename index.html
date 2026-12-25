@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>琴道 Piano Mastery — 从零基础到业余极限的钢琴可视化学习手册</title>
+  <meta name="description" content="面向所有水平钢琴爱好者的系统化可视化自学指南：从 LV.0 零基础到 LV.6 非专业普通人业余天花板（古典+流行双轨），内置可发声交互电钢键盘、五线谱锚点识谱刷题、流行和弦伴奏工作台、切分踏板演示、节拍器与精选视频乐谱库。" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Noto+Sans+SC:wght@400;500;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <!-- Sticky Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark">琴道</span>
+        <span>
+          <span class="brand-title">Piano Mastery</span>
+          <span class="brand-sub">LV.0 → LV.6 可视化钢琴指南</span>
+        </span>
+      </a>
+
+      <nav aria-label="主导航">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#roadmap">升级路线</a></li>
+          <li><a href="#fundamentals">交互实验室</a></li>
+          <li><a href="#classical">古典专项</a></li>
+          <li><a href="#pop">流行与即兴</a></li>
+          <li><a href="#gear">护手与购琴</a></li>
+          <li><a href="#videos">视频与谱库</a></li>
+          <li><a href="#diagnoser">自测与打卡</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn--primary btn--sm nav-cta-desktop" href="#diagnoser">六维自测</a>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-label="切换导航菜单" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="hero-kicker">SYSTEMATIC PIANO HANDBOOK · LV.0 TO AMATEUR CEILING</p>
+          <h1 class="hero-title">从零基础到业余极限的钢琴可视化学习手册</h1>
+          <p class="hero-desc">
+            拒绝瀑布流死记硬背。按<strong>LV.0 零基础 → LV.6 普通人业余天花板</strong>系统打通<strong>通用基本功</strong>、<strong>古典演奏</strong>与<strong>流行弹唱即兴</strong>双轨，内建真实 Web Audio 发声电钢键盘、五线谱识谱刷题、伴奏织体工作台与节拍器。
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn--primary" href="#roadmap">浏览 LV.0–6 完整路线</a>
+            <a class="btn btn--ghost" href="#fundamentals">打开可发声键盘实验室</a>
+          </div>
+          <div class="hero-metrics">
+            <div>
+              <div class="metric-value">LV.0 → LV.6</div>
+              <div class="metric-label">7 阶古典与流行双轨指南</div>
+            </div>
+            <div>
+              <div class="metric-value">4 大发声实验室</div>
+              <div class="metric-label">键盘 / 识谱 / 伴奏 / 踏板</div>
+            </div>
+            <div>
+              <div class="metric-value">34 课 + 6 谱库</div>
+              <div class="metric-label">B站与 YouTube 精选核验</div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <figure class="hero-frame">
+            <img src="./assets/images/hero-piano.jpg" alt="阳光下的音乐厅级三角钢琴黑白键与金色琴弦铸铁骨架" />
+            <figcaption class="hero-caption-bar">
+              <span><strong>通用基本功底座</strong> + <strong>古典 &amp; 流行双轨精通</strong></span>
+              <span class="tag tag--burgundy">88 Keys · Web Audio</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 1: LV.0 to LV.6 Progression Roadmap -->
+    <section class="section section--surface" id="roadmap">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">01 · PROGRESSION ROADMAP</p>
+            <h2 class="section-title">LV.0 零基础 → LV.6 普通人业余天花板全阶梯升级指南</h2>
+            <p class="section-lead">
+              面向所有水平钢琴爱好者。点击任意阶段查看该级别典型画像、核心必练技能、避坑提醒、晋级自测硬标准、教材建议与直达精选视频。
+            </p>
+          </div>
+          <a class="btn btn--ghost btn--sm" href="#diagnoser">不确定自己的阶段？去做六维自测 →</a>
+        </div>
+
+        <div class="level-strip" id="level-strip" role="tablist" aria-label="钢琴进阶阶段选择"></div>
+        <div class="level-detail" id="level-detail" role="tabpanel"></div>
+      </div>
+    </section>
+
+    <!-- Section 2: Universal Fundamentals & Interactive Labs -->
+    <section class="section" id="fundamentals">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">02 · INTERACTIVE LABS &amp; FUNDAMENTALS</p>
+            <h2 class="section-title">通用基本功：高清解剖图解 &amp; 可发声交互实验室</h2>
+            <p class="section-lead">
+              无论主攻古典作品还是流行弹唱即兴，所有上限都建立在这五大通用支柱上：自然放松手型、五线谱锚点视奏、音阶穿跨指、切分踏板与科学慢练法。
+            </p>
+          </div>
+        </div>
+
+        <div class="subtabs" id="fundamentals-subtabs" role="tablist" aria-label="钢琴基本功实验室切换">
+          <button type="button" class="subtab-btn is-active" data-tab="tab-keyboard" role="tab" aria-selected="true">① 25 键发声键盘 · 音阶与和弦</button>
+          <button type="button" class="subtab-btn" data-tab="tab-sightread" role="tab" aria-selected="false">② 五线谱锚点与识谱刷题</button>
+          <button type="button" class="subtab-btn" data-tab="tab-posture" role="tab" aria-selected="false">③ 手型解剖 · 指法编号 · 踏板图解</button>
+          <button type="button" class="subtab-btn" data-tab="tab-pedal-metro" role="tab" aria-selected="false">④ 切分踏板演示 &amp; 节拍器</button>
+          <button type="button" class="subtab-btn" data-tab="tab-techniques" role="tab" aria-selected="false">⑤ 12 项核心技巧 &amp; 高效练琴法</button>
+        </div>
+
+        <!-- Tab 1: Interactive 25-Key Piano Lab -->
+        <div class="tab-panel is-active" id="tab-keyboard">
+          <div id="keyboard-lab-mount"></div>
+        </div>
+
+        <!-- Tab 2: Interactive Grand Staff Sight-Reading Lab -->
+        <div class="tab-panel" id="tab-sightread">
+          <div id="sightread-lab-mount"></div>
+        </div>
+
+        <!-- Tab 3: Editorial Diagrams (Posture, Finger Numbers, Pedals) -->
+        <div class="tab-panel" id="tab-posture">
+          <div class="diagram-card">
+            <div class="diagram-card__bar">
+              <div>
+                <strong>钢琴手型与腕部解剖正误对比图</strong>
+                <span class="diagram-card__sub">建立“平直手腕 + 拱形手架 + 指尖承重”，从根源杜绝折指与手腕腱鞘炎</span>
+              </div>
+              <button type="button" class="btn btn--ghost btn--sm" data-zoom-target="posture-diagram-img">放大查看</button>
+            </div>
+            <div class="diagram-card__media">
+              <img id="posture-diagram-img" class="zoomable-diagram" src="./assets/images/posture-hands.jpg" alt="钢琴正确放松手型与错误塌腕折指解剖对比图" />
+            </div>
+            <div class="diagram-annotations diagram-annotations--2">
+              <div class="annotation-item">
+                <div class="annotation-item__num" style="color:var(--sage);">✓ 正确演奏手型（自然重量传导）</div>
+                <h4>小臂与键盘齐平 · 手腕平直柔和 · 掌关节自然拱起</h4>
+                <p>手臂重量顺着平直的骨骼桥梁自然直达指尖，指尖第一关节稳稳站立不塌陷，每次落键后手腕与肩膀保持柔软无憋劲。</p>
+              </div>
+              <div class="annotation-item">
+                <div class="annotation-item__num" style="color:var(--burgundy);">✗ 危险演奏手型（劳损与提速杀手）</div>
+                <h4>手腕深度下塌 · 指尖第一关节折指塌陷</h4>
+                <p>手腕低于琴键会持续挤压腕管肌腱并切断手臂重量传导；折指会导致触键发虚、音色干瘪且永远无法流畅跑动十六分音符。</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="diagram-card">
+            <div class="diagram-card__bar">
+              <div>
+                <strong>钢琴国际标准双手对称指法编号图</strong>
+                <span class="diagram-card__sub">蓝色 = 左手（从左至右 5-4-3-2-1） · 酒红 = 右手（从左至右 1-2-3-4-5）</span>
+              </div>
+              <button type="button" class="btn btn--ghost btn--sm" data-zoom-target="fingers-diagram-img">放大查看</button>
+            </div>
+            <div class="diagram-card__media">
+              <img id="fingers-diagram-img" class="zoomable-diagram" src="./assets/images/finger-numbers.jpg" alt="钢琴双手对称标准指法编号：左手5-4-3-2-1与右手1-2-3-4-5" />
+            </div>
+            <div class="diagram-annotations diagram-annotations--3">
+              <div class="annotation-item">
+                <div class="annotation-item__num">记忆铁律 · 1 指永远是大拇指</div>
+                <h4>双手互为镜像对称</h4>
+                <p>无论左手还是右手：<strong>1 指 = 拇指</strong>、<strong>2 指 = 食指</strong>、<strong>3 指 = 中指</strong>、<strong>4 指 = 无名指</strong>、<strong>5 指 = 小指</strong>。乐谱上标注的数字即指对应手指。</p>
+              </div>
+              <div class="annotation-item">
+                <div class="annotation-item__num" style="color:var(--slate);">左手低音区（5 → 1）</div>
+                <h4>从低音向高音自然上行</h4>
+                <p>左手小指（5 指）负责最厚重的低音根音，拇指（1 指）负责高音侧与跨指枢纽；注意保持 4/5 指独立支撑不发飘。</p>
+              </div>
+              <div class="annotation-item">
+                <div class="annotation-item__num" style="color:var(--burgundy);">右手旋律区（1 → 5）</div>
+                <h4>高音 4/5 指主唱旋律</h4>
+                <p>在大部分古典和流行曲中，最动人的高音主旋律往往落在较弱的 4/5 指上，日常练琴要刻意把手臂重心倾注到外侧手指。</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="diagram-card">
+            <div class="diagram-card__bar">
+              <div>
+                <strong>三角钢琴三踏板功能 &amp; 脚跟落地支点图解</strong>
+                <span class="diagram-card__sub">脚后跟始终稳贴地板作支点，仅用前脚掌柔和调控踏板深浅</span>
+              </div>
+              <button type="button" class="btn btn--ghost btn--sm" data-zoom-target="pedals-diagram-img">放大查看</button>
+            </div>
+            <div class="diagram-card__media">
+              <img id="pedals-diagram-img" class="zoomable-diagram" src="./assets/images/pedals-diagram.jpg" alt="钢琴三踏板编号1柔音2保持音3延音及脚跟落地踩踏支点图解" />
+            </div>
+            <div class="diagram-annotations diagram-annotations--3">
+              <div class="annotation-item">
+                <div class="annotation-item__num">踏板 ① · Una Corda（左踏板）</div>
+                <h4>柔音踏板（左脚控制）</h4>
+                <p>三角钢琴上微移击弦机使榔头少击一根琴弦，音色瞬间变得轻柔朦胧（立式琴则是缩短榔头行程），常用于德彪西、肖邦极弱段落。</p>
+              </div>
+              <div class="annotation-item">
+                <div class="annotation-item__num">踏板 ② · Sostenuto（中踏板）</div>
+                <h4>选择性保持音 / 立式弱音踏板</h4>
+                <p>三角钢琴中踏板可仅延长踩下瞬间按住的低音（常用于拉赫玛尼诺夫、德彪西）；家用立式琴中踏板通常为夜间练琴减音毡布开关。</p>
+              </div>
+              <div class="annotation-item">
+                <div class="annotation-item__num" style="color:var(--brass);">踏板 ③ · Damper（右踏板 · 最常用）</div>
+                <h4>延音踏板（右脚控制）</h4>
+                <p>抬起所有止音器让琴弦自由共鸣共振，是钢琴 95% 场合使用的“灵魂踏板”。务必牢记脚后跟贴地不悬空、用耳朵听着换干净！</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 4: Syncopated Pedal Demo & Visual Metronome -->
+        <div class="tab-panel" id="tab-pedal-metro">
+          <div id="rhythm-pedal-mount"></div>
+        </div>
+
+        <!-- Tab 5: 12 Core Techniques + 6 Practice Laws -->
+        <div class="tab-panel" id="tab-techniques">
+          <div style="margin-bottom:28px;">
+            <p class="section-eyebrow" style="margin-bottom:8px;">HOW TO PRACTICE SMARTER</p>
+            <h3 style="margin:0 0 16px 0;font-size:1.25rem;">比“死磕 3 小时”快 5 倍的 6 大科学练琴法则</h3>
+            <div class="card-grid-3" id="practice-laws-grid"></div>
+          </div>
+
+          <div>
+            <p class="section-eyebrow" style="margin-bottom:8px;">ESSENTIAL TECHNIQUE ENCYCLOPEDIA</p>
+            <h3 style="margin:0 0 16px 0;font-size:1.25rem;">钢琴 12 项核心演奏技巧速查百科</h3>
+            <div class="card-grid-3" id="techniques-grid"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Dedicated Classical Track -->
+    <section class="section section--surface" id="classical">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">03 · CLASSICAL PIANO TRACK</p>
+            <h2 class="section-title">古典专项：四大音乐时期风格与曲目进阶阶梯</h2>
+            <p class="section-lead">
+              从《菲伯尔/拜厄》出发，一路经由巴赫复调、莫扎特与贝多芬古典架构、肖邦浪漫歌唱到德彪西印象派光影，按合理难度爬坡才能练出真功夫而不伤手。
+            </p>
+          </div>
+          <span class="tag tag--burgundy">对应体系：ABRSM 1–8 级 / 业余十级精品</span>
+        </div>
+
+        <div class="card-grid-2" id="classical-pillars-grid" style="margin-bottom:36px;"></div>
+
+        <div style="margin-bottom:14px;">
+          <p class="section-eyebrow" style="margin-bottom:6px;">REPERTOIRE &amp; ETUDE LADDER</p>
+          <h3 style="margin:0;font-size:1.3rem;">古典钢琴教材、练习曲与代表名曲 6 阶爬坡表</h3>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table data-table--responsive">
+            <thead>
+              <tr>
+                <th>阶段</th>
+                <th>核心时期</th>
+                <th>推荐教材 / 练习曲</th>
+                <th>经典代表曲目</th>
+                <th>本阶段攻克重点</th>
+              </tr>
+            </thead>
+            <tbody id="classical-ladder-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Dedicated Pop Accompaniment & Improvisation Track -->
+    <section class="section" id="pop">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">04 · POP ACCOMPANIMENT &amp; IMPROVISATION</p>
+            <h2 class="section-title">流行与即兴专项：和弦进行、左手织体与自弹自唱</h2>
+            <p class="section-lead">
+              不想只死背固定琴谱？掌握“级数思维 + 和弦转位 + 左手伴奏织体”三大杠杆，看一张简谱/吉他和弦谱就能随时坐下为自己和朋友弹唱任何流行歌！
+            </p>
+          </div>
+          <span class="tag tag--slate">Web Audio 伴奏织体实时演示</span>
+        </div>
+
+        <div id="pop-chord-lab-mount" style="margin-bottom:36px;"></div>
+
+        <div class="card-grid-2" id="pop-pillars-grid" style="margin-bottom:36px;"></div>
+
+        <div style="margin-bottom:14px;">
+          <p class="section-eyebrow" style="margin-bottom:6px;">ESSENTIAL POP &amp; JAZZ PROGRESSIONS</p>
+          <h3 style="margin:0;font-size:1.3rem;">流行/影视/爵士 5 大万能和弦进行速查表</h3>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table data-table--responsive">
+            <thead>
+              <tr>
+                <th>进行名称</th>
+                <th>罗马级数</th>
+                <th>C 大调示例</th>
+                <th>听觉氛围</th>
+                <th>经典代表歌曲</th>
+              </tr>
+            </thead>
+            <tbody id="pop-formulas-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Hand Health & Instrument Buying Guide -->
+    <section class="section section--surface" id="gear">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">05 · HAND HEALTH &amp; INSTRUMENT BUYING</p>
+            <h2 class="section-title">科学护手防伤红线 &amp; 买琴避坑指南（电钢 vs 真钢）</h2>
+            <p class="section-lead">
+              成人学琴最容易踩的两个大坑：买错 61 键无配重玩具琴，或者手腕僵硬死砸练出腱鞘炎。把下面两张表看透，少花冤枉钱、健康弹一辈子。
+            </p>
+          </div>
+        </div>
+
+        <div class="card-grid-2" id="hand-health-grid" style="margin-bottom:44px;"></div>
+
+        <div style="margin-bottom:14px;">
+          <p class="section-eyebrow" style="margin-bottom:6px;">DIGITAL VS ACOUSTIC BUYING MATRIX</p>
+          <h3 style="margin:0;font-size:1.3rem;">各阶段预算购琴科学选配表（拒绝智商税）</h3>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table data-table--responsive">
+            <thead>
+              <tr>
+                <th>阶段与预算</th>
+                <th>推荐琴型</th>
+                <th>核心硬指标</th>
+                <th>口碑参考型号</th>
+                <th>选购避坑建议</th>
+              </tr>
+            </thead>
+            <tbody id="buying-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Verified Video Library & Free Score Tools -->
+    <section class="section" id="videos">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">06 · CURATED VIDEOS &amp; FREE SCORES</p>
+            <h2 class="section-title">精选核验视频库 &amp; 免费乐谱/乐理工具导航</h2>
+            <p class="section-lead">
+              整合 B站系统教材逐条精讲（拜厄/哈农/车尔尼 599/谢佳巴赫创意曲）、好和弦 NiceChord、PianoTV、Josh Wright、Pianote 与 tonebase 免费大师课，附带本地学习打卡进度。
+            </p>
+          </div>
+        </div>
+
+        <div id="video-hub-mount"></div>
+      </div>
+    </section>
+
+    <!-- Section 7: Self-Assessment Diagnoser & Practice Tracker -->
+    <section class="section section--surface" id="diagnoser">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">07 · SELF-DIAGNOSIS &amp; DAILY HABITS</p>
+            <h2 class="section-title">钢琴六维能力自测 &amp; 每日高效练琴打卡</h2>
+            <p class="section-lead">
+              拖动六维滑块实时生成你的钢琴能力雷达图与最紧迫的两块短板处方；下方每日练琴模板与录音自查清单自动保存在本地浏览器。
+            </p>
+          </div>
+        </div>
+
+        <div id="diagnoser-mount"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Full-screen Lightbox Modal -->
+  <div class="lightbox" id="img-lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="钢琴图解大图预览">
+    <div class="lightbox__inner">
+      <div class="lightbox__top">
+        <span id="lightbox-caption" class="lightbox__caption"></span>
+        <button type="button" class="btn btn--ghost btn--sm" id="lightbox-close" aria-label="关闭大图">关闭 ✕</button>
+      </div>
+      <div class="lightbox__body">
+        <img id="lightbox-img" src="" alt="" />
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong style="color:#ffffff;">琴道 · Piano Mastery</strong> — 从零基础（LV.0）到普通人业余极限（LV.6）的开源可视化钢琴学习手册。
+      </div>
+      <div style="display:flex;gap:18px;flex-wrap:wrap;">
+        <a href="https://github.com/buggg-hfc/piano-mastery" target="_blank" rel="noopener noreferrer">GitHub 仓库</a>
+        <a href="https://github.com/buggg-hfc/piano-mastery/tree/main/docs" target="_blank" rel="noopener noreferrer">Markdown 文档版</a>
+        <a href="#top">返回顶部 ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>
